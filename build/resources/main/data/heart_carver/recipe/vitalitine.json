@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "heart_carver:crushed_vitalitine"
+    },
+    "b": {
+      "tag": "c:foods/raw_meat"
+    }
+  },
+  "result": {
+    "id": "heart_carver:vitalitine",
+    "count": 1
+  }
+}

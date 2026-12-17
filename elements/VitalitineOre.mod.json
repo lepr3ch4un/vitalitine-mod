@@ -52,7 +52,7 @@
     "rarity": "COMMON",
     "immuneToFire": false,
     "creativeTabs": [
-      "CUSTOM:InventoryTab"
+      "CUSTOM:InvTab"
     ],
     "destroyTool": "pickaxe",
     "customDrop": "CUSTOM:CrushedVitalitine",
@@ -123,7 +123,8 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
-    "generateFeature": true,
+    "onTickUpdate": "VitalitineOreOnTickUpdate",
+    "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [
       "Blocks.DRIPSTONE_BLOCK"

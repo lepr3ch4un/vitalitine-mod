@@ -1,0 +1,2 @@
+#whether or not extra hearts have a special texture (turn this off to avoid visual glitches with mods that alter the way the game displays health or allow the player to get more than 80 max health)
+show_overlay = true

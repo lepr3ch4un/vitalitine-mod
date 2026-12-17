@@ -1,0 +1,12 @@
+{
+  "_fv": 92,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "thorns",
+    "normalDeathMessage": "%1$s's heart was stolen",
+    "itemDeathMessage": "%2$s stole %1$s's heart",
+    "playerDeathMessage": "%1$s's heart was stolen whilst trying to escape %2$s"
+  }
+}

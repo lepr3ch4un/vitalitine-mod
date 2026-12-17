@@ -1,0 +1,29 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-17 03:06:52 -0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:cold_ocean": "2026-12-17 03:07:00 -0700",
+      "minecraft:beach": "2026-12-17 03:06:56 -0700",
+      "minecraft:forest": "2026-12-17 03:06:52 -0700"
+    },
+    "done": false
+  },
+  "heart_carver:recipes/vitalitine_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-17 03:16:07 -0700"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-17 03:16:16 -0700"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

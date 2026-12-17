@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aca"
+  ],
+  "key": {
+    "a": {
+      "item": "heart_carver:vitalitine"
+    },
+    "b": {
+      "item": "minecraft:netherite_sword"
+    },
+    "c": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "id": "heart_carver:heart_carver",
+    "count": 1
+  }
+}

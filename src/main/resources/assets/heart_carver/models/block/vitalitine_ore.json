@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "heart_carver:block/vitalitine_ore_bottom",
+    "up": "heart_carver:block/vitalitine_ore_top",
+    "north": "minecraft:block/dripstone_block",
+    "east": "minecraft:block/dripstone_block",
+    "south": "minecraft:block/dripstone_block",
+    "west": "minecraft:block/dripstone_block",
+    "particle": "heart_carver:block/vitalitine_ore_bottom"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,22 @@
+{
+  "heart_carver:recipes/heart_carver_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-17 04:47:23 -0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-17 04:43:31 -0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-12-17 04:47:14 -0700",
+      "minecraft:swamp": "2026-12-17 04:43:32 -0700"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

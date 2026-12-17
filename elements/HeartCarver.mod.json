@@ -15,12 +15,12 @@
       "fixedValue": []
     },
     "creativeTabs": [
-      "CUSTOM:InventoryTab"
+      "CUSTOM:InvTab"
     ],
     "efficiency": 4.0,
-    "attackSpeed": 1.0,
+    "attackSpeed": 1.6,
     "enchantability": 22,
-    "damageVsEntity": 4.0,
+    "damageVsEntity": 5.0,
     "usageCount": 32,
     "glowCondition": {
       "fixedValue": false

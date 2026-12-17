@@ -1,0 +1,479 @@
+{
+  "mod_elements": [
+    {
+      "name": "VitalitineUse",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_use",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineUseProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Vitalitine",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/item/VitalitineItem.java",
+          "src/main/resources/assets/heart_carver/models/item/vitalitine.json"
+        ]
+      }
+    },
+    {
+      "name": "HeartCarveEnemy",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_carve_enemy",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/HeartCarveEnemyProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "HeartCarver",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_carver",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/item/HeartCarverItem.java",
+          "src/main/resources/assets/heart_carver/models/item/heart_carver.json"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/heart_carver/blockstates/vitalitine_ore.json",
+          "src/main/java/net/mcreator/heart_carver/block/VitalitineOreBlock.java",
+          "src/main/resources/data/heart_carver/loot_table/blocks/vitalitine_ore.json",
+          "src/main/resources/assets/heart_carver/models/block/vitalitine_ore.json",
+          "src/main/resources/assets/heart_carver/models/item/vitalitine_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "CrushedVitalitine",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crushed_vitalitine",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/item/CrushedVitalitineItem.java",
+          "src/main/resources/assets/heart_carver/models/item/crushed_vitalitine.json"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplay0",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_0",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplay0Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplayOffset0",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_offset_0",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplayOffset0Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplay1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplay1Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplayOffset1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_offset_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplayOffset1Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHearts0",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "vitalitine_hearts_0",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/eliaslib/client/screens/VitalitineHearts0Overlay.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHearts1",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "vitalitine_hearts_1",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/eliaslib/client/screens/VitalitineHearts1Overlay.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHearts2",
+      "type": "overlay",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "vitalitine_hearts_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/eliaslib/client/screens/VitalitineHearts2Overlay.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplayOffset2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_offset_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplayOffset2Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineHeartsDisplay2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_hearts_display_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/VitalitineHeartsDisplay2Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "InvTab",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inv_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "HeartSteal",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_steal",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/heart_carver/damage_type/heart_steal.json"
+        ]
+      }
+    },
+    {
+      "name": "Client",
+      "type": "config",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "client",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/configuration/ClientConfiguration.java"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/heart_carver/recipe/vitalitine.json",
+          "src/main/resources/data/heart_carver/advancement/recipes/vitalitine_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "HeartCarverRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_carver_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/heart_carver/recipe/heart_carver.json",
+          "src/main/resources/data/heart_carver/advancement/recipes/heart_carver_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "VitalitineVein",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalitine_vein",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/heart_carver/neoforge/biome_modifier/vitalitine_vein_biome_modifier.json",
+          "src/main/resources/data/heart_carver/worldgen/configured_feature/vitalitine_vein.json",
+          "src/main/resources/data/heart_carver/worldgen/placed_feature/vitalitine_vein.json"
+        ]
+      }
+    },
+    {
+      "name": "HeartRipOnKeyPressed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_rip_on_key_pressed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/heart_carver/procedures/HeartRipOnKeyPressedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "HeartRip",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "heart_rip"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:piglin_loved": [
+      "~Vitalitine@CUSTOM:Vitalitine"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~HeartCarver@CUSTOM:HeartCarver"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~VitalitineOre@CUSTOM:VitalitineOre"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:InvTab": [
+      "Vitalitine",
+      "CrushedVitalitine",
+      "HeartCarver",
+      "VitalitineOre"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "item.eliaslib.dragonskin_parchment": "Dragonskin Parchment",
+      "item_group.eliaslib.inventory_tab": "Eli\u0027s Library",
+      "item.eliaslib.eli": "Eli",
+      "item.eliaslib.vitalitine": "Vitalitine",
+      "item.eliaslib.heart_carver": "Heart Carver",
+      "block.eliaslib.vitalitine_ore": "Vitalitine Ore",
+      "item.eliaslib.crushed_vitalitine": "Crushed Vitalitine",
+      "item.vitalitine.vitalitine": "Vitalitine",
+      "item.vitalitine.heart_carver": "Heart Carver",
+      "block.vitalitine.vitalitine_ore": "Vitalitine Ore",
+      "item.vitalitine.crushed_vitalitine": "Crushed Vitalitine",
+      "item_group.vitalitine.inv_tab": "Vitalitine",
+      "item.heart_carver.vitalitine": "Vitalitine",
+      "item.heart_carver.heart_carver": "Heart Carver",
+      "block.heart_carver.vitalitine_ore": "Vitalitine Ore",
+      "item.heart_carver.crushed_vitalitine": "Crushed Vitalitine",
+      "item_group.heart_carver.inv_tab": "Heart Carver",
+      "death.attack.heart_steal": "%1$s\u0027s heart was stolen",
+      "death.attack.heart_steal.item": "%2$s stole %1$s\u0027s heart",
+      "death.attack.heart_steal.player": "%1$s\u0027s heart was stolen whilst trying to escape %2$s",
+      "heart_carver.configuration.showvitalitineheartsoverlay": "Show vitalitine hearts overlay",
+      "heart_carver.configuration.show_overlay": "ShowOverlay",
+      "heart_carver.configuration.clientsidesettingsforheartcarvermod": "client side settings for heart carver mod"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/heart_carver/init/HeartCarverModConfigs.java",
+      "src/main/java/net/mcreator/heart_carver/init/HeartCarverModBrewingRecipes.java",
+      "src/main/java/net/mcreator/heart_carver/init/HeartCarverModItems.java",
+      "src/main/java/net/mcreator/heart_carver/init/HeartCarverModBlocks.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/heart_carver/mixin/ItemInHandRendererMixin.java",
+      "src/main/java/net/mcreator/heart_carver/HeartCarverModPlayerAnimationAPI.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/EntityRenderDispatcherMixin.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/CameraAccessor.java",
+      "src/main/java/net/mcreator/heart_carver/network/PlayPlayerAnimationMessage.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/PlayerAnimationMixin.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/ItemInHandLayerMixin.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/heart_carver.mixins.json",
+      "src/main/java/net/mcreator/heart_carver/HeartCarverMod.java",
+      "src/main/java/net/mcreator/heart_carver/init/HeartCarverModTabs.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/PlayerAnimationRendererMixin.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/LevelRendererMixin.java",
+      "src/main/java/net/mcreator/heart_carver/mixin/LivingEntityRendererMixin.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "heart_carver",
+    "modName": "Heart Carver",
+    "version": "1.0.0",
+    "author": "\"the shovel\"",
+    "websiteURL": "https://www.instagram.com/welcome2mapletown?utm_source\u003dig_web_button_share_sheet\u0026fqnt\u003dZDNlZDc0MzIxNw\u003d\u003d",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [
+      "jei"
+    ],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "made this with mah big ol hog",
+    "modElementsPackage": "net.mcreator.heart_carver"
+  },
+  "mcreatorVersion": 202600349611
+}

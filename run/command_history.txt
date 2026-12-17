@@ -1,2 +1,19 @@
 /give Dev vitalitine:vitalitine
 /gamemode survival
+/place feature heart_carver:vitalitine_vein
+/place feature heart_carver:vitalitine_vein ~ ~ ~
+/place feature minecraft:ore_coal ~ ~ ~
+/place feature heart_carver:vitalitine_vein ~ ~ ~
+/gamemode survival
+/place feature heart_carver:vitalitine_vein -194 63 163
+/place feature heart_carver:vitalitine_vein -187 63 167
+/place feature heart_carver:vitalitine_vein -250 64 104
+/summon minecraft:chicken ~ ~ ~ {Glowing:1b}
+/gamemode creative
+/gamemode survival
+/gamemode spectator
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/item replace entity @e[type=husk] weapon.mainhand with heart_carver:heart_carver
+/gamemode survival

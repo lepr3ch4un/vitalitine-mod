@@ -12,7 +12,7 @@
     "name": "Vitalitine",
     "rarity": "COMMON",
     "creativeTabs": [
-      "CUSTOM:InventoryTab"
+      "CUSTOM:InvTab"
     ],
     "stackSize": 64,
     "enchantability": 0,

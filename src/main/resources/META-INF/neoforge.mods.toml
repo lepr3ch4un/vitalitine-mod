@@ -3,9 +3,9 @@ loaderVersion="[4,)"
 license="MIT License"
 
 [[mods]]
-modId="vitalitine"
+modId="heart_carver"
 version="1.0.0"
-displayName="Vitalitine"
+displayName="Heart Carver"
 displayURL="https://www.instagram.com/welcome2mapletown?utm_source=ig_web_button_share_sheet&fqnt=ZDNlZDc0MzIxNw=="
 credits="made this with mah big ol hog"
 authors="\"the shovel\""
@@ -13,18 +13,20 @@ authors="\"the shovel\""
 # Start of user code block mod configuration
 # End of user code block mod configuration
 
+[[mixins]]
+    config = "heart_carver.mixins.json"
 
 # Start of user code block custom mixins
 # End of user code block custom mixins
 
-[[dependencies.vitalitine]]
+[[dependencies.heart_carver]]
     modId="neoforge"
     type="required"
     versionRange="[21.1.265,)"
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.vitalitine]]
+[[dependencies.heart_carver]]
     modId="minecraft"
     type="required"
     versionRange="[1.21.1]"
@@ -32,6 +34,12 @@ authors="\"the shovel\""
     side="BOTH"
 
 
+[[dependencies.heart_carver]]
+    modId="jei"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 
 
 # Start of user code block dependencies configuration

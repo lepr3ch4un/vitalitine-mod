@@ -1,0 +1,32 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Vitalitine",
+      "Items.NETHERITE_SWORD"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:Vitalitine",
+      "CUSTOM:Vitalitine",
+      "CUSTOM:Vitalitine",
+      "CUSTOM:Vitalitine",
+      "Items.NETHERITE_SWORD",
+      "CUSTOM:Vitalitine",
+      "CUSTOM:Vitalitine",
+      "Blocks.OBSIDIAN",
+      "CUSTOM:Vitalitine"
+    ],
+    "recipeReturnStack": "CUSTOM:HeartCarver",
+    "name": "heart_carver",
+    "namespace": "mod"
+  }
+}

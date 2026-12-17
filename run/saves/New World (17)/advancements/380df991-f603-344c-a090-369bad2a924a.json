@@ -1,0 +1,27 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-17 04:57:53 -0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:stony_shore": "2026-12-17 04:57:54 -0700"
+    },
+    "done": false
+  },
+  "heart_carver:recipes/heart_carver_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-17 04:58:17 -0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_by_something": "2026-12-17 05:04:02 -0700"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}
