@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "vitalitine:block/vitalitine_ore"
+    },
+    "facing=east": {
+      "model": "vitalitine:block/vitalitine_ore",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "vitalitine:block/vitalitine_ore",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "vitalitine:block/vitalitine_ore",
+      "y": 270
+    }
+  }
+}

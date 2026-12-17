@@ -1,0 +1,13 @@
+{
+  "item.eliaslib.dragonskin_parchment": "Dragonskin Parchment",
+  "item_group.eliaslib.inventory_tab": "Eli's Library",
+  "item.eliaslib.eli": "Eli",
+  "item.eliaslib.vitalitine": "Vitalitine",
+  "item.eliaslib.heart_carver": "Heart Carver",
+  "block.eliaslib.vitalitine_ore": "Vitalitine Ore",
+  "item.eliaslib.crushed_vitalitine": "Crushed Vitalitine",
+  "item.vitalitine.vitalitine": "Vitalitine",
+  "item.vitalitine.heart_carver": "Heart Carver",
+  "block.vitalitine.vitalitine_ore": "Vitalitine Ore",
+  "item.vitalitine.crushed_vitalitine": "Crushed Vitalitine"
+}

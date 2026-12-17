@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "vitalitine:vitalitine_ore",
+  "step": "underground_ores"
+}

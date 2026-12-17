@@ -1,0 +1,2 @@
+/give Dev vitalitine:vitalitine
+/gamemode survival

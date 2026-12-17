@@ -1,0 +1,49 @@
+{
+  "_fv": 92,
+  "_type": "overlay",
+  "definition": {
+    "priority": "HIGHEST",
+    "components": [
+      {
+        "type": "sprite",
+        "data": {
+          "sprite": "vitalitine_hearts.png",
+          "spritesCount": 21,
+          "spriteIndex": {
+            "fixedValue": 0.0,
+            "name": "VitalitineHeartsDisplay0"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 122,
+          "y": 191,
+          "locked": false
+        }
+      },
+      {
+        "type": "sprite",
+        "data": {
+          "sprite": "vitalitine_hearts.png",
+          "spritesCount": 21,
+          "spriteIndex": {
+            "fixedValue": 0.0,
+            "name": "VitalitineHeartsDisplay1"
+          },
+          "anchorPoint": "BOTTOM_CENTER",
+          "x": 122,
+          "y": 182,
+          "locked": false
+        }
+      }
+    ],
+    "baseTexture": "",
+    "overlayTarget": "Ingame",
+    "displayCondition": "VitalitineHeartsDisplayOffset1",
+    "gridSettings": {
+      "spacingX": 9,
+      "spacingY": 9,
+      "offsetX": 0,
+      "offsetY": 0,
+      "snapOnGrid": false
+    }
+  }
+}
